@@ -17,7 +17,7 @@ Learning an interpretable risk scoring system for maximizing decision net benefi
 [(arXiv)](https://arxiv.org/abs/2604.04241)[(github)](https://github.com/ccwwhh100/RSS_DNB)
 
 Guided data generation for understanding model behavior, with E. M. Kıral and N. Aydın, **Proceedings of the 40th Annual Conference on Neural Information Processing Systems (NeurIPS)**, Sydney-Atlanta-Paris, 2026. 
-[(arXiv)](https://arxiv.org/abs/2502.06658)[(github)](https://github.com/sibirbil/EvD)
+[(arXiv)](https://arxiv.org/abs/2502.06658)[(github)](https://github.com/sibirbil/GuidedDataGeneration)
 
 Coherent local explanations for mathematical optimization, with D. Otto and J. Kurtz, **Optimization Letters**, 71, 107549, 2027.
 [(DOI)](https://doi.org/10.1016/j.orl.2026.107549)[(arXiv)](https://arxiv.org/abs/2502.04840)[(github)](https://github.com/daanotto/CLEMO)
